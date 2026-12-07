@@ -24,7 +24,7 @@ from openpyxl.chart import BarChart, Reference
 
 HERE = Path(__file__).parent
 输入 = HERE / "jobs.csv"
-输出 = HERE / "岗位画像.xlsx"
+输出 = HERE / "report.xlsx"
 
 # 用来从职位名里统计的关键词
 技能词 = [

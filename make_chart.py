@@ -77,6 +77,6 @@ for i, (_, n) in enumerate(词频):
 ax.grid(axis="x", alpha=0.3)
 
 plt.tight_layout(rect=[0, 0, 1, 0.96])
-输出 = HERE / "岗位概览.png"
+输出 = HERE / "overview.png"
 plt.savefig(输出, dpi=140, bbox_inches="tight", facecolor="white")
 print("已生成：", 输出.name, f"（{输出.stat().st_size/1024:.0f} KB）")
