@@ -1,8 +1,8 @@
-# 深圳「工业视觉」岗位画像
+﻿# 深圳「工业视觉」岗位画像
 
 抓取深圳地区「工业视觉」相关岗位，分析薪资、学历、经验和技能要求 —— 用数据回答一个问题：**这个方向到底要什么人、给多少钱。**
 
-![岗位概览](岗位概览.png)
+![岗位概览](overview.png)
 
 ## 数据
 
@@ -73,16 +73,16 @@ pip install pandas openpyxl matplotlib
 
 ```
 python parse_jobs.py     # 页面文字 → jobs.csv
-python analyze_jobs.py   # jobs.csv → 岗位画像.xlsx（7 个工作表 + 4 张图表）
-python make_chart.py     # jobs.csv → 岗位概览.png
+python analyze_jobs.py   # jobs.csv → report.xlsx（7 个工作表 + 4 张图表）
+python make_chart.py     # jobs.csv → overview.png
 ```
 
 ## 输出物
 
 | 文件 | 内容 |
 |---|---|
-| `岗位画像.xlsx` | 7 个工作表：岗位明细、薪资分布、学历、经验、技能关键词、**大专可投**、结论 |
-| `岗位概览.png` | 2×2 组合图，可直接放进汇报或 README |
+| `report.xlsx` | 7 个工作表：岗位明细、薪资分布、学历、经验、技能关键词、**大专可投**、结论 |
+| `overview.png` | 2×2 组合图，可直接放进汇报或 README |
 | `jobs.csv` | 清洗后的结构化数据 |
 
 ## 项目结构
@@ -93,8 +93,8 @@ job-data/
 ├── analyze_jobs.py     统计分析 → Excel 报告
 ├── make_chart.py       生成概览图
 ├── jobs.csv            148 条结构化职位数据
-├── 岗位画像.xlsx        分析报告
-├── 岗位概览.png         概览图
+├── report.xlsx         分析报告
+├── overview.png        概览图
 └── README.md
 ```
 
